@@ -1,0 +1,227 @@
+<!--
+Name: Rithik Kottaram
+Student Number: 400468545
+MacID: kottarar
+
+I certify that this material is my original work and has not been
+copied or used without acknowledgement. I have not made my work
+available to anyone else.
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rithik Kottaram</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Calibri", serif;
+    line-height: 1.6;
+    background-image: linear-gradient(rgb(243, 86, 86), #f79292);
+}
+
+h1, h2, h3 {
+    font-family: "Calibri", serif;
+}
+
+header {
+    background: #411717;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+}
+
+nav {
+    background: #111;
+    text-align: center;
+    padding: 0.5rem;
+}
+
+nav a {
+    color: white;
+    margin: 0 1rem;
+    text-decoration: none;
+}
+
+section {
+    padding: 1rem;
+    max-width: 600px;
+    margin: 1rem auto;
+    background: #fffefe;
+    border-radius: 8px;
+    
+}
+
+.project, .Education, .work, .hobbies {
+
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+}
+
+footer {
+    background: #411717;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.profile img {
+    width: 120px;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 0.5rem 0;
+    }
+
+    .profile {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="profile">
+<img src="profile.jpg" alt="Profile photo">
+<h1><i>Rithik Kottaram</i></h1>
+</div>
+<p>Automation Engineering Student | Software Engineer | Teaching Assistant</p>
+</header>
+
+<nav>
+<a href="#education">Education</a>
+<a href="#work">Work</a>
+<a href="#hobbies">Extracurriculars</a>
+<a href="#projects">Projects</a>
+</nav>
+
+<section id="education">
+<h2>Education</h2>
+<ul>
+<li>McMaster University – Bachelor of Technology, Automation Systems Engineering Technology (Expected 2026)</li>
+<li>IBM Professional Certificate – AI Developer (2025)</li>
+<li>IBM Specialization – IT & Cloud Fundamentals (2025)</li>
+<li>Mohawk College – FANUC HandlingTool Certification (2025)</li>
+</ul>
+</section>
+
+<section id="work">
+<h2>Experience</h2>
+
+<p><b><i>Software Engineer Intern – CloudLeap Inc.</i></b></p>
+<ul>
+<li>Contributed to the development and enhancement of enterprise-level software solutions within a cross-functional product team,
+focusing on logistics and transportation management systems (TMS)
+</li>
+<li>Collaborated with external stakeholders at Descartes to integrate Restricted Party Screening (RPS) capabilities; reviewed API
+documentation and technical manuals to align third-party software with internal platform architecture
+</li>
+<li>Contributed to the implementation of EDI (Electronic Data Interchange) file integration to support compliance with American BPS
+(Brokerage Processing System) protocols, improving data transmission accuracy and regulatory alignment
+</li>
+<li>Participated in full software development lifecycle (SDLC) activities including requirements analysis, code implementation, testing,
+deployment, and system optimization</li>
+<li>Gained hands-on experience in supply chain automation, B2B integration, and cloud-based SaaS environments, contributing to
+improved operational efficiency
+</li>
+<li>Practiced agile methodologies, attended sprint meetings, and produced technical documentation to support ongoing product
+development and client onboarding
+</li>
+<li>Enhanced communication skills by interfacing with cross-disciplinary teams including software engineers, quality assurance, and
+business stakeholders
+</li>
+</ul>
+<a href="https://cloudleap.com">CloudLeap</a>
+
+<p><b><i>Teaching Assistant – McMaster University</i></b></p>
+<ul>
+<li>Provided academic support for an undergraduate engineering course in systems engineering fundamentals through structured
+office hours and individualized guidance.
+</li>
+<li>Evaluated and graded major course deliverables, applying consistent assessment criteria and providing detailed, constructive
+feedback.
+</li>
+<li>Supported students in both one-on-one and group settings, advising on project deliverables, system requirements, and
+documentation quality</li>
+<li>Reinforced core systems engineering concepts and best practices, contributing to student understanding of structured problemsolving and design processes.
+</li>
+</ul>
+<a href="https://mcmaster.ca">McMaster University</a>
+
+
+</section>
+<section id="hobbies">
+<h2>Extracurriculars</h2>
+<ul>
+<li><i><b>McMaster Rocket League Team</i></b> <ul><li>Competed for a $30,000 scholarship in national collegiate Rocket League tournaments.
+</li>
+<li>Collaborated with esports committee to promote events and boost student engagement in gaming.</li>
+</ul>
+</li>
+<li><i><b>Youth Advisory Committee</b></i> <ul><li>Provided input on youth-focused public health initiatives</li><li>Participated in team activities and discussions
+</li></ul></li>
+<li><i><b>Royal Conservatory of Canada Music Certification</b></i> <ul><li>Completed Level 12 certification in Guitar and Piano</li><li>Over a decade of formal classical music training</li><li>Demonstrates discipline, performance skills, and long-term commitment</li></ul></li>
+</ul>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="project">
+<p><b><i>Dual-Authentication Smart Safe Box (Embedded Systems & IoT Project)</i></b></p>
+<ul>
+    <li>Designed and built a dual-factor access control system requiring both RFID authentication and a 5-digit PIN for secure access
+    </li>
+    <li>Integrated RFID reader, keypad, LCD, LEDs, buzzer, and servo motor with an Arduino Mega to control a physical locking mechanism.
+    </li>
+    <li>Implemented real-time user feedback via LCD prompts, LED indicators, and audible alerts for access granted/denied states.
+    </li>
+    <li>Developed a local HMI in LabVIEW to display lock status, authentication attempts, and system states.
+    </li>
+    <li>Implemented cloud-based monitoring using Ubidots, enabling remote status visualization, authentication logging, and email alerts
+        after repeated failed attempts.
+    </li>
+    <li>Designed full electrical schematics and system wiring and assembled a functional 3D-printed safe enclosure.
+    </li>
+    <li>Demonstrated end-to-end IoT integration: embedded control → local HMI → cloud dashboard.
+    </li>
+</ul>
+</div>
+
+<div class="project">
+<p><b><i>Electrical Engineering 12V Battery Charger</i></b></p>
+<ul>
+<li>Designed and built a 12V battery charger circuit, demonstrating proficiency in electrical component analysis</li>
+<li>Produced detailed reports and effectively communicated findings to project teams</li>
+<li>Created and wired circuits given circuit diagrams and schematics to prove electrical principles</li>
+<li>Worked with Analog Discovery 2 to build active bandpass filter circuits as well as simulate the behaviour of diodes, BJTs,
+MOSFETs, and other transistors.</li>
+</ul>
+</div>
+
+</section>
+
+
+
+<footer>
+<p>&copy; 2026 Rithik Kottaram</p>
+</footer>
+
+</body>
+</html>
